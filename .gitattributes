@@ -1,0 +1,2 @@
+# OXI groove files must keep LF line endings (the format the OXI App writes)
+Grooves/*.txt text eol=lf
